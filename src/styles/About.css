@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+body{
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      padding: 0;
+      
+}
+.about-container {
+  background: #0b032d;
+  color: #ffffff;
+  min-height: 100vh;
+  padding: 100px 30px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.about-header {
+  text-align: center;
+  margin-bottom: 60px;
+
+}
+
+.about-header h2 {
+  font-size: 40px;
+  color: #b084ff;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.about-header p {
+  max-width: 750px;
+  margin: auto;
+  font-size: 18px;
+  color: #d0ccec;
+  line-height: 1.6;
+}
+
+
+.about-card {
+  max-width: 900px;
+  margin: auto;
+  background: rgba(98, 0, 255, 0.18);
+  border: 1px solid rgba(161, 86, 250, 0.35);
+  padding: 40px;
+  border-radius: 22px;
+  box-shadow: 0px 0px 35px rgba(100, 30, 200, 0.35);
+  margin-bottom: 70px;
+}
+
+.about-card h3 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #e5d7ff;
+  margin-top: 10px;
+}
+
+.about-card p {
+  color: #dcd7f3;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 10px;
+}
+
+
+.about-features {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 35px;
+  margin-bottom: 60px;
+}
+
+
+.feature-card {
+  background: rgba(90, 39, 200, 0.24);
+  border: 1px solid rgba(161, 86, 250, 0.25);
+  padding: 25px;
+  border-radius: 18px;
+  text-align: left;
+  box-shadow: 0px 0px 25px rgba(120, 40, 255, 0.25);
+  transition: all 0.3s ease-in-out;
+  position: relative;
+}
+
+
+.feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0px 0px 35px rgba(160, 90, 255, 0.45);
+  border-color: rgba(200, 130, 255, 0.4);
+}
+
+
+.feature-icon {
+  font-size: 45px;
+  color: #d6b3ff;
+  margin-bottom: 14px;
+  display: block;
+}
+
+
+.feature-card h4 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #f1e5ff;
+  margin-bottom: 10px;
+  margin-left: 70px;
+  margin-top: -50px;
+}
+
+.feature-card p {
+  color: #dcd7f3;
+  font-size: 14px;
+  line-height: 1.5;
+  margin-left: 70px;
+}
+
+
+@media (max-width: 768px) {
+  .about-container {
+    padding: 80px 20px;
+  }
+
+  .about-header h2 {
+    font-size: 32px;
+  }
+
+  .about-card {
+    padding: 30px;
+  }
+
+  .feature-card {
+    text-align: center;
+  }
+
+  .feature-icon {
+    margin: auto auto 12px auto;
+  }
+  .about-features{
+    grid-template-columns: 1fr;
+  }
+}
